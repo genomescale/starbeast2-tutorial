@@ -1,9 +1,20 @@
 ---
 author: Huw A. Ogilvie
-level: Intermediate
 title: StarBEAST2 v1.0.0 tutorial
 subtitle: Estimating species trees using StarBEAST2
-beastversion: 2.7.x
+beastversion_tutorial: 2.7.x
+workflow: Basic workflow
+status: current
+keywords:
+- multispecies coalescent
+- species tree
+- molecular clock
+- relaxed clock
+packages:
+- StarBEAST2
+domains:
+- macroevolution
+- population genetics
 ---
 
 
